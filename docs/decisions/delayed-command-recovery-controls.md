@@ -1,6 +1,6 @@
 # Delayed commands and recovery controls — accepted decision
 
-For [Delayed-command compaction and recovery-control protocol](https://github.com/0xRowdy/true-count/issues/43). The user accepted the product boundary in the live discussion: keep small per-device progress markers, expire detailed synchronization history safely, and require stale devices to refresh before uploading while preserving unsynced work for reconciliation. Revoked devices require fresh sign-in. Protocol mechanics belong to implementation, not another extended product discussion. Planning only; the issue resolution is canonical.
+For [Delayed-command compaction and recovery-control protocol](https://github.com/0xRowdy/tableside/issues/43). The user accepted the product boundary in the live discussion: keep small per-device progress markers, expire detailed synchronization history safely, and require stale devices to refresh before uploading while preserving unsynced work for reconciliation. Revoked devices require fresh sign-in. Protocol mechanics belong to implementation, not another extended product discussion. Planning only; the issue resolution is canonical.
 
 ## Product behavior
 
@@ -47,8 +47,8 @@ The privacy decision owns the final disclosed schedule and provider qualificatio
 
 ## Handoffs
 
-- [US launch privacy rights and release disclosures](https://github.com/0xRowdy/true-count/issues/36): consume these retention endpoints and qualify the final schedule, provider copies and deletion disclosures.
-- [Subscription lineage retention and late restoration](https://github.com/0xRowdy/true-count/issues/44): consume the common acceptance/recovery invariants; purchase-specific ownership evidence and late restoration remain that decision.
+- [US launch privacy rights and release disclosures](https://github.com/0xRowdy/tableside/issues/36): consume these retention endpoints and qualify the final schedule, provider copies and deletion disclosures.
+- [Subscription lineage retention and late restoration](https://github.com/0xRowdy/tableside/issues/44): consume the common acceptance/recovery invariants; purchase-specific ownership evidence and late restoration remain that decision.
 - Existing synchronization and operations implementation must verify the matrix above. No new planning ticket, production change or additional recovery release gate is created here.
 
 Evidence and prior contracts: [retention investigation](../research/billing-recovery-control-retention.md), [synchronization](local-persistence-account-synchronization.md), [account lifecycle](authentication-account-lifecycle.md), [operations and recovery](backend-operating-envelope-disaster-recovery.md).

@@ -1,6 +1,6 @@
 {
   "generated": "2026-09-14 (sampling, two-card and first occurrence pass) to 2026-09-15 00:09 MDT (supplementary pass, final files, freeze)",
-  "issue": "https://github.com/0xRowdy/true-count/issues/15",
+  "issue": "https://github.com/0xRowdy/tableside/issues/15",
   "report": "docs/research/blackjack-coaching-validation.md",
   "calculator": {
     "name": "Eric Farmer, blackjack (GPL-3.0-or-later), not vendored",

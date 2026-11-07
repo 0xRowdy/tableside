@@ -1,6 +1,6 @@
 # Launch age eligibility: bounded legal evidence
 
-Research date: 2026-09-08. Supports [Launch age eligibility and geographic access](https://github.com/0xRowdy/true-count/issues/34). Assumptions supplied for this investigation: Colorado publisher; US/English distribution; simulated blackjack, craps and roulette training; community strategy publication and ratings; subscriptions and advertising; no real-money wagering or prizes. This is decision support, not a compliance certification or a fifty-state survey. No audience decision is recorded here.
+Research date: 2026-09-08. Supports [Launch age eligibility and geographic access](https://github.com/0xRowdy/tableside/issues/34). Assumptions supplied for this investigation: Colorado publisher; US/English distribution; simulated blackjack, craps and roulette training; community strategy publication and ratings; subscriptions and advertising; no real-money wagering or prizes. This is decision support, not a compliance certification or a fifty-state survey. No audience decision is recorded here.
 
 ## Federal and Colorado baseline
 

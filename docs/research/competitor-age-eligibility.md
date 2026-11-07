@@ -1,6 +1,6 @@
 # Competitor age eligibility
 
-Research date: 2026-09-08. Related decisions: [Launch age eligibility and geographic access #34](https://github.com/0xRowdy/true-count/issues/34) and [prelaunch age review #42](https://github.com/0xRowdy/true-count/issues/42). This is a bounded comparison of five training and simulation products, building on [launch pricing research](launch-pricing.md).
+Research date: 2026-09-08. Related decisions: [Launch age eligibility and geographic access #34](https://github.com/0xRowdy/tableside/issues/34) and [prelaunch age review #42](https://github.com/0xRowdy/tableside/issues/42). This is a bounded comparison of five training and simulation products, building on [launch pricing research](launch-pricing.md).
 
 ## Findings
 

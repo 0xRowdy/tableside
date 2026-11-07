@@ -1,6 +1,6 @@
 # Beta and production store distribution readiness — accepted decision
 
-For [Beta and production store distribution readiness](https://github.com/0xRowdy/true-count/issues/45). The owner accepted the integrated contract through Q12 in the live discussion. Planning only: no account setup, invitations, submission, paid provisioning, or release is authorized here.
+For [Beta and production store distribution readiness](https://github.com/0xRowdy/tableside/issues/45). The owner accepted the integrated contract through Q12 in the live discussion. Planning only: no account setup, invitations, submission, paid provisioning, or release is authorized here.
 
 ## Accepted in the live discussion
 
@@ -24,7 +24,7 @@ The following operational details consolidate the accepted choices and platform 
 
 ### Accepted content-rights handoff
 
-[Built-in and reference content rights](https://github.com/0xRowdy/true-count/issues/47#issuecomment-5669433821) now supplies the app-content sourcing contract. Before external beta and production distribution, verify the included content inventory, actual permissions/tool terms and offline credits. Use original or suitable free replacements for uncleared items; if required launch coverage cannot be preserved, hold the affected release and return the concrete choice to the owner. Numeric blackjack correctness remains a separate qualification. The source channels' inclusion in credits does not establish a reuse license or endorsement.
+[Built-in and reference content rights](https://github.com/0xRowdy/tableside/issues/47#issuecomment-5669433821) now supplies the app-content sourcing contract. Before external beta and production distribution, verify the included content inventory, actual permissions/tool terms and offline credits. Use original or suitable free replacements for uncleared items; if required launch coverage cannot be preserved, hold the affected release and return the concrete choice to the owner. Numeric blackjack correctness remains a separate qualification. The source channels' inclusion in credits does not establish a reuse license or endorsement.
 
 ### Publisher, identities and build control
 

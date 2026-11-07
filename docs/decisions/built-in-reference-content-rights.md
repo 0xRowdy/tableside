@@ -1,6 +1,6 @@
 # Built-in and reference content rights — accepted decision
 
-For [Built-in and reference content rights](https://github.com/0xRowdy/true-count/issues/47). The owner accepted the complete contract through Q6 in the live discussion. Planning only: no paid licenses, rights-holder contact or asset publication is authorized.
+For [Built-in and reference content rights](https://github.com/0xRowdy/tableside/issues/47). The owner accepted the complete contract through Q6 in the live discussion. Planning only: no paid licenses, rights-holder contact or asset publication is authorized.
 
 ## Accepted in the live discussion
 
@@ -13,7 +13,7 @@ For [Built-in and reference content rights](https://github.com/0xRowdy/true-coun
 
 ## Existing source inventory and rights evidence
 
-The primary channel choices guide discovery and teaching research, not automatic adoption of every presented strategy or table convention. The accepted launch catalog and exact rules remain in [Launch game rules and practice strategies](https://github.com/0xRowdy/true-count/issues/3). The claimed [Blackjack coaching reference validation](https://github.com/0xRowdy/true-count/issues/15) remains responsible for mathematical correctness, rule-specific fallbacks and deviation thresholds. This decision does not certify them.
+The primary channel choices guide discovery and teaching research, not automatic adoption of every presented strategy or table convention. The accepted launch catalog and exact rules remain in [Launch game rules and practice strategies](https://github.com/0xRowdy/tableside/issues/3). The claimed [Blackjack coaching reference validation](https://github.com/0xRowdy/tableside/issues/15) remains responsible for mathematical correctness, rule-specific fallbacks and deviation thresholds. This decision does not certify them.
 
 No specific video corpus was selected or fully reviewed in this session. The supplied channel pages were checked, but did not expose usable full video contents to the browsing tool. Existing research supplies the concrete references below; a channel link alone is not evidence for a particular teaching claim.
 
@@ -76,7 +76,7 @@ Bundle the text credits and required notices for offline reading; opening an ext
 
 ### Release checks and unresolved rights
 
-Apply these checks before external beta distribution and again for the actual production content set. Recheck changed content, source inputs, licenses, tool terms relevant to the use or sponsor conditions when they affect a later release. Feed the results into [Beta and production store distribution readiness](https://github.com/0xRowdy/true-count/issues/45), without creating a parallel release process.
+Apply these checks before external beta distribution and again for the actual production content set. Recheck changed content, source inputs, licenses, tool terms relevant to the use or sponsor conditions when they affect a later release. Feed the results into [Beta and production store distribution readiness](https://github.com/0xRowdy/tableside/issues/45), without creating a parallel release process.
 
 | Check | Required outcome |
 | --- | --- |

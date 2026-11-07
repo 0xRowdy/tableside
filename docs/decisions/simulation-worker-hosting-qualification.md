@@ -1,8 +1,8 @@
 # Standardized simulation worker hosting and qualification design — accepted decision
 
-Decision ticket: [Standardized simulation worker hosting and qualification design](https://github.com/0xRowdy/true-count/issues/41), part of the [MVP decision map](https://github.com/0xRowdy/true-count/issues/1).
+Decision ticket: [Standardized simulation worker hosting and qualification design](https://github.com/0xRowdy/tableside/issues/41), part of the [MVP decision map](https://github.com/0xRowdy/tableside/issues/1).
 
-Accepted through live discussion and final integrated review. The [resolution comment](https://github.com/0xRowdy/true-count/issues/41#issuecomment-5595191439) on the decision ticket is canonical; this file preserves the accepted contract for repository readers. This is a planning decision and does not authorize infrastructure provisioning or paid experiments.
+Accepted through live discussion and final integrated review. The [resolution comment](https://github.com/0xRowdy/tableside/issues/41#issuecomment-5595191439) on the decision ticket is canonical; this file preserves the accepted contract for repository readers. This is a planning decision and does not authorize infrastructure provisioning or paid experiments.
 
 ## Accepted hosting selection
 
@@ -32,7 +32,7 @@ Each physical attempt has an immutable identifier, a budget authorization, expir
 
 The engine receives no infrastructure clocks or billing logic. The runner cooperatively yields and checkpoints before its deadline, including mid-session or during final settlement. A failed checkpoint resumes the previous committed state, with the same run key, session indices and random consumption. Finalized session receipts prevent duplicate evidence. A fence prevents stale writes, but does not prove the old process stopped costing money.
 
-Preserve the authoritative identity, shared cancellation, correction, deletion and retention contracts in [Evaluation identity and safe result reuse](https://github.com/0xRowdy/true-count/issues/32#issuecomment-5580084537). Do not introduce another random allocation, retry slot exemption or admission clock through hosting.
+Preserve the authoritative identity, shared cancellation, correction, deletion and retention contracts in [Evaluation identity and safe result reuse](https://github.com/0xRowdy/tableside/issues/32#issuecomment-5580084537). Do not introduce another random allocation, retry slot exemption or admission clock through hosting.
 
 ## Spending controls
 

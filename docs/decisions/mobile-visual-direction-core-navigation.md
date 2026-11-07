@@ -1,6 +1,6 @@
 # Mobile visual direction and core navigation — accepted decision
 
-Accepted through live review of the [three-variant throwaway prototype](https://github.com/0xRowdy/true-count/blob/b7a82eee9f231bbe5be9498e5df6aa909ebdce3e/docs/prototypes/mobile-visual-direction.prototype.html) for [Mobile visual direction and core navigation](https://github.com/0xRowdy/true-count/issues/30). This is a planning decision; it does not implement the production app.
+Accepted through live review of the [three-variant throwaway prototype](https://github.com/0xRowdy/tableside/blob/b7a82eee9f231bbe5be9498e5df6aa909ebdce3e/docs/prototypes/mobile-visual-direction.prototype.html) for [Mobile visual direction and core navigation](https://github.com/0xRowdy/tableside/issues/30). This is a planning decision; it does not implement the production app.
 
 ## Accepted visual system and navigation: Variant A ("Tab Bar Hub")
 

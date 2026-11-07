@@ -1,6 +1,6 @@
 # Launch advertising provider — accepted decision
 
-For [Launch advertising provider and privacy controls](https://github.com/0xRowdy/true-count/issues/35). The user accepted contextual-only advertising and the gambling-ad block, then confirmed the minimum launch package in the live discussion. Planning only; the canonical resolution is recorded on the issue.
+For [Launch advertising provider and privacy controls](https://github.com/0xRowdy/tableside/issues/35). The user accepted contextual-only advertising and the gambling-ad block, then confirmed the minimum launch package in the live discussion. Planning only; the canonical resolution is recorded on the issue.
 
 ## Accepted
 

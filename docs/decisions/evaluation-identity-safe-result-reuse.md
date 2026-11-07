@@ -1,8 +1,8 @@
 # Evaluation identity and safe result reuse — accepted decision
 
-Decision ticket: [Evaluation identity and safe result reuse](https://github.com/0xRowdy/true-count/issues/32), part of the [MVP decision map](https://github.com/0xRowdy/true-count/issues/1).
+Decision ticket: [Evaluation identity and safe result reuse](https://github.com/0xRowdy/tableside/issues/32), part of the [MVP decision map](https://github.com/0xRowdy/tableside/issues/1).
 
-Q1–Q7 and the integrated contract were accepted in live discussion through Q8. The [resolution comment](https://github.com/0xRowdy/true-count/issues/32#issuecomment-5580084537) is canonical; this file preserves the accepted contract for repository readers. Planning only; no evaluation service has been implemented.
+Q1–Q7 and the integrated contract were accepted in live discussion through Q8. The [resolution comment](https://github.com/0xRowdy/tableside/issues/32#issuecomment-5580084537) is canonical; this file preserves the accepted contract for repository readers. Planning only; no evaluation service has been implemented.
 
 ## Accepted choices
 
@@ -46,7 +46,7 @@ An ambiguous dispatch or completion acknowledgement is reconciled against author
 
 An admitted unfinished revision/profile request occupies one of that author's two slots, including a request attached to shared computation. Requests held before admission occupy no slot. A repeated delivery of the same request is idempotent; a separate revision/profile request is a separate association. Reusing completed valid evidence requires no in-flight slot.
 
-Reserve shared execution cost once. Joining an existing run does not duplicate its reservation; any additional analysis/replay work needs its own measured remaining-cost allowance. Preserve the $100 monthly compute ceiling, $90 admission envelope, bounded batch authorization and budget-pause behavior from [Standardized simulation feasibility and expensive-strategy policy](https://github.com/0xRowdy/true-count/issues/31#issuecomment-5579089385). No join bypasses an author's slot limit or changes the run's original queue position. Cache eviction and later replay do not exempt repeated computation from cost controls.
+Reserve shared execution cost once. Joining an existing run does not duplicate its reservation; any additional analysis/replay work needs its own measured remaining-cost allowance. Preserve the $100 monthly compute ceiling, $90 admission envelope, bounded batch authorization and budget-pause behavior from [Standardized simulation feasibility and expensive-strategy policy](https://github.com/0xRowdy/tableside/issues/31#issuecomment-5579089385). No join bypasses an author's slot limit or changes the run's original queue position. Cache eviction and later replay do not exempt repeated computation from cost controls.
 
 Measure request attachment/admission waits separately from the run's original admission-to-completion time. Joins, pauses, supersession, month rollover and retries cannot reset the original run clock or conceal a latency miss.
 
@@ -70,13 +70,13 @@ Each revision/profile association records its revision reference, requested full
 
 Keep authorship, remixes, ratings and popularity attached to their own revisions and accounts. Sharing computation does not merge those records. Source deletion replaces controlled personal attribution with “Deleted author,” removes controlled author prose, and preserves permitted nonpersonal source relationships. It cannot restore a deleted listing or cause a surviving author's evidence to disappear solely because that author did not initiate the computation.
 
-Apply validated executable-removal restrictions to affected evidence and future matching requests as well as existing copies. Do not infer that numerical equivalence permits bypassing a removal. Distinguish voluntary delisting, account deletion and validated required removal under [Community content rights and author deletion](https://github.com/0xRowdy/true-count/issues/29#issuecomment-5573968803). Preserved evidence requires a legitimate surviving basis; otherwise make it unavailable and perform the required cleanup.
+Apply validated executable-removal restrictions to affected evidence and future matching requests as well as existing copies. Do not infer that numerical equivalence permits bypassing a removal. Distinguish voluntary delisting, account deletion and validated required removal under [Community content rights and author deletion](https://github.com/0xRowdy/tableside/issues/29#issuecomment-5573968803). Preserved evidence requires a legitimate surviving basis; otherwise make it unavailable and perform the required cleanup.
 
 While legitimate revision/history dependencies remain, retain their required evidence and recovery records. After the last dependency disappears, bulky manifests, checkpoints and session/result payloads enter a 30-day retention period. Earlier account-deletion or required-removal cleanup takes precedence, including the accepted seven-day active-system deletion target where applicable. A legitimate new dependency arriving before purge cancels orphan cleanup; purge and attachment must be serialized.
 
 The surviving minimal matching/allocation record contains only the content fingerprint, version/specification identities needed to match it, original run allocation, and required lifecycle/reuse restriction state. It contains no author identity, prose or private practice history. Preserve it while the evaluation version remains eligible for reuse. Retire that version from new reuse before removing the record, and do not later re-enable it without recovering its authoritative allocation history. Preserve the global no-reused-random-tuples constraint in allocation controls. Version retirement does not erase evidence still required by legitimate history dependencies.
 
-Content fingerprints and opaque provenance are not automatically anonymous. [US launch privacy rights and release disclosures](https://github.com/0xRowdy/true-count/issues/36) must inventory this category, its purpose, access, version-retirement expiry trigger and purge owner, and qualify it against the accepted deletion/removal contract. If required cleanup prevents keeping an allocation, preserve unavailability rather than introducing an implicit reroll exception. Recovery controls must also prevent restored backups from reviving removed public content or treating previously allocated specifications as new.
+Content fingerprints and opaque provenance are not automatically anonymous. [US launch privacy rights and release disclosures](https://github.com/0xRowdy/tableside/issues/36) must inventory this category, its purpose, access, version-retirement expiry trigger and purge owner, and qualify it against the accepted deletion/removal contract. If required cleanup prevents keeping an allocation, preserve unavailability rather than introducing an implicit reroll exception. Recovery controls must also prevent restored backups from reviving removed public content or treating previously allocated specifications as new.
 
 ### Required implementation scenarios
 
@@ -99,7 +99,7 @@ These are qualification requirements, not tests performed during planning.
 
 ### Resolution and handoffs
 
-This explicitly corrects [Community simulation capacity and operating budget](https://github.com/0xRowdy/true-count/issues/19#issuecomment-5564607629): safe reuse attaches revisions to the original authoritative evaluation and random allocation; independently allocated run keys do not necessarily produce identical draws. Its original cancel-on-supersede wording is refined to remove a dependency and stop shared computation only when no eligible admitted demand remains.
+This explicitly corrects [Community simulation capacity and operating budget](https://github.com/0xRowdy/tableside/issues/19#issuecomment-5564607629): safe reuse attaches revisions to the original authoritative evaluation and random allocation; independently allocated run keys do not necessarily produce identical draws. Its original cancel-on-supersede wording is refined to remove a dependency and stop shared computation only when no eligible admitted demand remains.
 
 The architecture's revision-specific manifest is clarified into revision request provenance plus a shared execution manifest; its unique-key and deterministic-recovery rules are preserved. Analysis-only corrections explicitly share the old execution allocation through predecessor provenance.
 

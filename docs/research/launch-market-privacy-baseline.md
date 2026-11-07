@@ -1,6 +1,6 @@
 # Launch-market privacy and distribution baseline
 
-Research date: 2026-09-07. Supports [Launch markets and data residency](https://github.com/0xRowdy/true-count/issues/27). The user subsequently accepted the launch, publisher and exact hosting choices in the [canonical resolution](https://github.com/0xRowdy/true-count/issues/27#issuecomment-5573339375). This note preserves research and proposal wording preceding the decision; it does not certify compliance. Provider evidence is in [Provider processing locations](provider-processing-locations.md).
+Research date: 2026-09-07. Supports [Launch markets and data residency](https://github.com/0xRowdy/tableside/issues/27). The user subsequently accepted the launch, publisher and exact hosting choices in the [canonical resolution](https://github.com/0xRowdy/tableside/issues/27#issuecomment-5573339375). This note preserves research and proposal wording preceding the decision; it does not certify compliance. Provider evidence is in [Provider processing locations](provider-processing-locations.md).
 
 ## Distribution is distinct from user location
 
@@ -44,8 +44,8 @@ No Colorado-specific hosting mandate was identified in these sources. The propos
 
 ## Decision outcome and remaining handoffs
 
-1. The [canonical resolution](https://github.com/0xRowdy/true-count/issues/27#issuecomment-5573339375) records all accepted launch, publisher and hosting choices. Exact provider backup/support/log geography still needs qualification; do not equate primary hosting with universal processing restrictions.
-2. [Backend operating envelope and disaster recovery](https://github.com/0xRowdy/true-count/issues/28): finite retention by record category, deletion/revocation recovery controls, provider cleanup timing and exact backup design. Reconcile legal retention exceptions against product deadlines.
-3. [Transactional email provider and delivery operations](https://github.com/0xRowdy/true-count/issues/33), [Launch age eligibility and geographic access](https://github.com/0xRowdy/true-count/issues/34), and [Launch advertising provider and privacy controls](https://github.com/0xRowdy/true-count/issues/35) own the newly precise provider/audience decisions.
-4. [US launch privacy rights and release disclosures](https://github.com/0xRowdy/true-count/issues/36): applicability, rights/appeals, consent and disclosures using the resolved provider, audience, retention and community-content inputs.
+1. The [canonical resolution](https://github.com/0xRowdy/tableside/issues/27#issuecomment-5573339375) records all accepted launch, publisher and hosting choices. Exact provider backup/support/log geography still needs qualification; do not equate primary hosting with universal processing restrictions.
+2. [Backend operating envelope and disaster recovery](https://github.com/0xRowdy/tableside/issues/28): finite retention by record category, deletion/revocation recovery controls, provider cleanup timing and exact backup design. Reconcile legal retention exceptions against product deadlines.
+3. [Transactional email provider and delivery operations](https://github.com/0xRowdy/tableside/issues/33), [Launch age eligibility and geographic access](https://github.com/0xRowdy/tableside/issues/34), and [Launch advertising provider and privacy controls](https://github.com/0xRowdy/tableside/issues/35) own the newly precise provider/audience decisions.
+4. [US launch privacy rights and release disclosures](https://github.com/0xRowdy/tableside/issues/36): applicability, rights/appeals, consent and disclosures using the resolved provider, audience, retention and community-content inputs.
 5. Broader nonprivacy store submission and built-in/reference content rights remain map scope. Community rights retain their existing decision. This investigation does not resolve those decisions.

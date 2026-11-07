@@ -1,12 +1,12 @@
 # Offline access and subscription lifecycle — accepted decision
 
-Accepted from Q1–Q28, the user's review clarifications, and explicit acceptance of the service-outage boundary. Optional scope cuts have not been adopted. The resolution comment on [Offline access and subscription lifecycle](https://github.com/0xRowdy/true-count/issues/8#issuecomment-5564273168) is canonical; this file preserves the reviewed decision for repository readers.
+Accepted from Q1–Q28, the user's review clarifications, and explicit acceptance of the service-outage boundary. Optional scope cuts have not been adopted. The resolution comment on [Offline access and subscription lifecycle](https://github.com/0xRowdy/tableside/issues/8#issuecomment-5564273168) is canonical; this file preserves the reviewed decision for repository readers.
 
 ## Scope and existing contracts
 
 Specify offline access, account separation, allowance ownership, recovery, and reconnection for the iOS/Android MVP with blackjack, standard craps, and roulette. This is planning, not implementation or certification of a particular platform API.
 
-Preserve the accepted [access and premium benefits](https://github.com/0xRowdy/true-count/issues/2), [challenge semantics](https://github.com/0xRowdy/true-count/issues/4), [strategy execution model](https://github.com/0xRowdy/true-count/issues/5), [community lifecycle](https://github.com/0xRowdy/true-count/issues/6), [session ledgers](https://github.com/0xRowdy/true-count/issues/7), and [allowance accounting](https://github.com/0xRowdy/true-count/issues/10). In particular, the later ledger decision makes casino sessions strictly private; older community discussion does not authorize sharing them.
+Preserve the accepted [access and premium benefits](https://github.com/0xRowdy/tableside/issues/2), [challenge semantics](https://github.com/0xRowdy/tableside/issues/4), [strategy execution model](https://github.com/0xRowdy/tableside/issues/5), [community lifecycle](https://github.com/0xRowdy/tableside/issues/6), [session ledgers](https://github.com/0xRowdy/tableside/issues/7), and [allowance accounting](https://github.com/0xRowdy/tableside/issues/10). In particular, the later ledger decision makes casino sessions strictly private; older community discussion does not authorize sharing them.
 
 Ordinary free play remains unlimited within game-access rights. Free accounts have all three games online and one selected game offline. Premium includes all three offline, unlimited training, and no advertising. Session logging and complete saved-history/basic-results access remain free and available offline for locally held records. Reinstallation can restore synced records after online sign-in; it cannot guarantee recovery of device-only data. Ads never block saving or offline play and retain their accepted natural-break limits.
 
@@ -58,7 +58,7 @@ Afterward, free access includes the selected offline game, any valid available f
 
 ### Craps stopping and final settlement — review clarification
 
-“Finish the current roll” ends interactive training, not all game execution. Follow the accepted **Overrides, stopping, and blackjack fallbacks** rule in [Intuitive executable strategy creation](https://github.com/0xRowdy/true-count/issues/5#issuecomment-5556790279): stop new bets, return every wager the table rules permit removing, and automatically resolve the remaining committed wagers. In particular, established pass/come contracts cannot be refunded simply because access ended. Return removable place bets and removable odds according to the selected table conditions; the game engine determines removability for each wager and current state.
+“Finish the current roll” ends interactive training, not all game execution. Follow the accepted **Overrides, stopping, and blackjack fallbacks** rule in [Intuitive executable strategy creation](https://github.com/0xRowdy/tableside/issues/5#issuecomment-5556790279): stop new bets, return every wager the table rules permit removing, and automatically resolve the remaining committed wagers. In particular, established pass/come contracts cannot be refunded simply because access ended. Return removable place bets and removable odds according to the selected table conditions; the game engine determines removability for each wager and current state.
 
 Final settlement may generate additional rolls solely to resolve those existing contracts. It permits no new wagers, presses, replacement bets, progression restart, or discretionary strategy adjustments. The player may view settlement or pause/close and later resume that same settlement; this never reopens interactive play. No additional training turns, time, or challenge attempts are charged for automatic settlement. Legitimate wins/losses still affect the original session and its original training bankroll where applicable; they never refill a new day's allowance. Show “Training ended — settling existing bets; no further allowance used,” then the final results. A restart preserves the settlement position, outcomes, and already-applied payouts.
 
@@ -82,7 +82,7 @@ Keep policy versions attached to usage and historical results. Changes receive a
 
 A verified upgrade unlocks premium immediately and stops further free-allowance consumption without refunding earlier usage. For a session using the free training bankroll, finish its current turn and final settlement and end that allowance-funded session. Its remaining valid daily bankroll stays separate. Premium practice starts a new session using ordinary practice funding; premium winnings cannot replenish free training allowance. Outstanding already-funded wagers retain their legitimate settlements.
 
-After premium ends, use any remaining valid free allowance on the allowance device. Obtaining a missing daily grant requires connectivity and obeys ownership/replacement rules. Upgrading and downgrading are not independent sources of allowance. Ordinary practice funding defaults remain with [Practice funding and table-challenge balances](https://github.com/0xRowdy/true-count/issues/20); this decision does not invent those amounts.
+After premium ends, use any remaining valid free allowance on the allowance device. Obtaining a missing daily grant requires connectivity and obeys ownership/replacement rules. Upgrading and downgrading are not independent sources of allowance. Ordinary practice funding defaults remain with [Practice funding and table-challenge balances](https://github.com/0xRowdy/tableside/issues/20); this decision does not invent those amounts.
 
 ## Durable activity recovery and progress — Q5, Q17, Q21
 
@@ -143,13 +143,13 @@ If implementation estimates require cuts, consider deferring self-service allowa
 
 ## Architecture handoffs and map maintenance
 
-This product decision unblocks [Mobile platform and shared game-engine architecture](https://github.com/0xRowdy/true-count/issues/16). Its implementation contracts must cover durable exact recovery, separation of access enforcement from game execution, unchanged randomness/reference versions, safe stopping and settlement, and prevention of duplicated accounting. It must investigate technical feasibility rather than treating these product choices as already-verified capabilities.
+This product decision unblocks [Mobile platform and shared game-engine architecture](https://github.com/0xRowdy/tableside/issues/16). Its implementation contracts must cover durable exact recovery, separation of access enforcement from game execution, unchanged randomness/reference versions, safe stopping and settlement, and prevention of duplicated accounting. It must investigate technical feasibility rather than treating these product choices as already-verified capabilities.
 
 The implementation-choice fog has graduated into these focused map children, each waiting for the mobile architecture choice:
 
-- [Local persistence and account synchronization architecture](https://github.com/0xRowdy/true-count/issues/21)
-- [Authentication and account lifecycle](https://github.com/0xRowdy/true-count/issues/22)
-- [Subscription verification and entitlement implementation](https://github.com/0xRowdy/true-count/issues/23)
+- [Local persistence and account synchronization architecture](https://github.com/0xRowdy/tableside/issues/21)
+- [Authentication and account lifecycle](https://github.com/0xRowdy/tableside/issues/22)
+- [Subscription verification and entitlement implementation](https://github.com/0xRowdy/tableside/issues/23)
 
 Subscription verification and entitlement implementation also waits for Authentication and account lifecycle. The tickets own provider choice, operational contracts, and scenario validation; this decision does not certify technical feasibility. Broader release readiness, visual direction/onboarding/audio/tutorials, and delivery staging remain on the map. Authentication and account lifecycle owns the focused account-lifecycle decision; release readiness retains the broader privacy/release review.
 

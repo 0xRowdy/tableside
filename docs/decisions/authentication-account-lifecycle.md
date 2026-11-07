@@ -1,8 +1,8 @@
 # Authentication and account lifecycle — accepted decision
 
-Accepted through the live Q1–Q13 discussion, including final review of the integrated design and processing targets. The [original resolution comment](https://github.com/0xRowdy/true-count/issues/22#issuecomment-5565609337), as amended by the accepted 30-day deletion undo window below, is canonical; this file preserves the reviewed decision for repository readers.
+Accepted through the live Q1–Q13 discussion, including final review of the integrated design and processing targets. The [original resolution comment](https://github.com/0xRowdy/tableside/issues/22#issuecomment-5565609337), as amended by the accepted 30-day deletion undo window below, is canonical; this file preserves the reviewed decision for repository readers.
 
-Decision ticket: [Authentication and account lifecycle](https://github.com/0xRowdy/true-count/issues/22), part of the [MVP decision map](https://github.com/0xRowdy/true-count/issues/1).
+Decision ticket: [Authentication and account lifecycle](https://github.com/0xRowdy/tableside/issues/22), part of the [MVP decision map](https://github.com/0xRowdy/tableside/issues/1).
 
 This is planning for the iOS/Android MVP, not production implementation. Preserve the accepted offline lifecycle and local persistence/account synchronization decisions, including Supabase, stable account ownership, retained encrypted account-local records on ordinary sign-out, and online sign-in after explicit sign-out. Identity, subscription entitlement, and content readiness remain separate.
 
@@ -12,7 +12,7 @@ The later [subscription ownership decision](subscription-lineage-retention.md) r
 
 ## Accepted amendment — 30-day deletion undo window
 
-Accepted in the live discussion while working [Subscription lineage retention and late restoration](https://github.com/0xRowdy/true-count/issues/44). This supersedes Q7's no-recovery-period rule and the earlier assumption that every deletion request immediately enters irreversible cleanup.
+Accepted in the live discussion while working [Subscription lineage retention and late restoration](https://github.com/0xRowdy/tableside/issues/44). This supersedes Q7's no-recovery-period rule and the earlier assumption that every deletion request immediately enters irreversible cleanup.
 
 - Offer a clearly described 30-day undo window before permanent deletion, plus **Delete permanently now** in the app and web deletion paths. Both require fresh authentication, explicit choice and online acceptance.
 - Scheduling deletion immediately deactivates ordinary account access and hides owned public content/contributions. Preserve account data and linked sign-in methods during the window; do not run destructive account/provider cleanup or wipe device databases merely because deletion is scheduled. Devices lock ordinary access when they learn of the scheduled state.
@@ -170,10 +170,10 @@ These are acceptance requirements, not tests run during this planning session.
 
 ### Named handoffs
 
-- [Subscription verification and entitlement implementation](https://github.com/0xRowdy/true-count/issues/23): implement existing-owner conflicts, the amended no-custom-post-erasure-transfer policy, store proof and serialized ownership, billing cancellation guidance, provider reconciliation and limited transaction retention.
-- [Launch markets and data residency](https://github.com/0xRowdy/true-count/issues/27): resolve applicable export/deletion duties, required retention, mail/auth/provider processing regions, and any shorter legal deletion periods. Store documentation alone does not settle these legal requirements.
-- [Backend operating envelope and disaster recovery](https://github.com/0xRowdy/true-count/issues/28): select finite backup/processing/control-record retention, independent deletion-control protection, restoration reconciliation, email/provider operating costs and monitoring; verify the accepted processing targets within budget or propose an explicit change.
-- [Community content rights and author deletion](https://github.com/0xRowdy/true-count/issues/29): resolve publication/copy/remix permissions, attribution and author-erasure obligations, including independently copied text and required exceptions to retained executable copies; wait for launch-market inputs. This graduated from release-readiness fog and does not reopen the accepted baseline without an explicit decision.
+- [Subscription verification and entitlement implementation](https://github.com/0xRowdy/tableside/issues/23): implement existing-owner conflicts, the amended no-custom-post-erasure-transfer policy, store proof and serialized ownership, billing cancellation guidance, provider reconciliation and limited transaction retention.
+- [Launch markets and data residency](https://github.com/0xRowdy/tableside/issues/27): resolve applicable export/deletion duties, required retention, mail/auth/provider processing regions, and any shorter legal deletion periods. Store documentation alone does not settle these legal requirements.
+- [Backend operating envelope and disaster recovery](https://github.com/0xRowdy/tableside/issues/28): select finite backup/processing/control-record retention, independent deletion-control protection, restoration reconciliation, email/provider operating costs and monitoring; verify the accepted processing targets within budget or propose an explicit change.
+- [Community content rights and author deletion](https://github.com/0xRowdy/tableside/issues/29): resolve publication/copy/remix permissions, attribution and author-erasure obligations, including independently copied text and required exceptions to retained executable copies; wait for launch-market inputs. This graduated from release-readiness fog and does not reopen the accepted baseline without an explicit decision.
 - Broader release readiness: account-required app-review rationale, final privacy/deletion disclosures, built-in/reference content licensing, and age/content requirements remain on the map. These are not certified by this decision.
 
 No production authentication, export service, deletion job, store integration or restore procedure is implemented here. Preserve the three-game launch scope and the user's direction to avoid elaborate offline account-lifecycle flows.

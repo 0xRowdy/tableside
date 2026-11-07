@@ -1,6 +1,6 @@
 # Onboarding and tutorial curriculum — accepted decision
 
-Planning for [Onboarding and tutorial curriculum](https://github.com/0xRowdy/true-count/issues/48). Accepted through live discussion and explicit prototype approval.
+Planning for [Onboarding and tutorial curriculum](https://github.com/0xRowdy/tableside/issues/48). Accepted through live discussion and explicit prototype approval.
 
 ## Accepted direction
 
@@ -43,7 +43,7 @@ Game basics introduce the bet/action controls, table conditions, turn phases, se
 
 ## Accepted prototype review
 
-The user explicitly approved the [prototype](https://github.com/0xRowdy/true-count/blob/cfa1e3f/docs/prototypes/onboarding-tutorial.prototype.html), retained on the throwaway branch `prototype/onboarding-tutorial`. All state is in memory; device switching simulates synchronization rather than implementing it. Existing production gameplay/editor behavior is represented only by handoff boundaries.
+The user explicitly approved the [prototype](https://github.com/0xRowdy/tableside/blob/cfa1e3f/docs/prototypes/onboarding-tutorial.prototype.html), retained on the throwaway branch `prototype/onboarding-tutorial`. All state is in memory; device switching simulates synchronization rather than implementing it. Existing production gameplay/editor behavior is represented only by handoff boundaries.
 
 Walkthroughs cover skipping into free play, cross-device Resume/Restart, offline interruption, depleted allowance with unlimited examples, and Check operational help followed by instruction after ending. Muted operation and a large-text toggle are available. All five walkthroughs executed successfully using a minimal DOM harness; the user subsequently approved the prototype. Production physical-device/accessibility verification remains an implementation release check.
 

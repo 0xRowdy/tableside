@@ -1,6 +1,6 @@
 # US launch privacy rights and disclosures — accepted planning decision
 
-For [US launch privacy rights and release disclosures](https://github.com/0xRowdy/true-count/issues/36#issuecomment-5639605743). Research checked 2026-09-11. The user accepted one nationwide privacy policy, the limited adult analytics opt-in approach, and no teen ads at launch in the live review. This is a planning contract, not a published privacy policy or completed compliance certification.
+For [US launch privacy rights and release disclosures](https://github.com/0xRowdy/tableside/issues/36#issuecomment-5639605743). Research checked 2026-09-11. The user accepted one nationwide privacy policy, the limited adult analytics opt-in approach, and no teen ads at launch in the live review. This is a planning contract, not a published privacy policy or completed compliance certification.
 
 ## Product choices
 

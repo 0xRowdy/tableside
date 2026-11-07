@@ -1,6 +1,6 @@
 # Launch audio catalog and controls — accepted decision
 
-Planning for [Launch audio catalog and controls](https://github.com/0xRowdy/true-count/issues/49). Accepted through Q1–Q15 and Q17 in the live discussion on 2026-09-14. This is a planning decision: it selects the finite audio and haptic contract, not final asset production or app implementation.
+Planning for [Launch audio catalog and controls](https://github.com/0xRowdy/tableside/issues/49). Accepted through Q1–Q15 and Q17 in the live discussion on 2026-09-14. This is a planning decision: it selects the finite audio and haptic contract, not final asset production or app implementation.
 
 ## Accepted direction
 
@@ -68,7 +68,7 @@ Card dealt has no haptic because it fires too often. Haptics for cues 13 through
 
 ## Advertising
 
-The Sound effects preference is forwarded to the ad SDK's app-level mute and volume settings before any ad request, so an interstitial after results respects it. Muted apps see fewer video ads; the advertising decision already treats ad revenue as unproven upside, so this costs nothing that was counted on. Ads never bypass the silent switch. This is an added release check under [Launch advertising provider and privacy controls](https://github.com/0xRowdy/true-count/issues/35), not a new ticket.
+The Sound effects preference is forwarded to the ad SDK's app-level mute and volume settings before any ad request, so an interstitial after results respects it. Muted apps see fewer video ads; the advertising decision already treats ad revenue as unproven upside, so this costs nothing that was counted on. Ads never bypass the silent switch. This is an added release check under [Launch advertising provider and privacy controls](https://github.com/0xRowdy/tableside/issues/35), not a new ticket.
 
 ## Muted equivalents and cues outside play
 
@@ -107,7 +107,7 @@ Defined now so the later release does not reopen this decision. Content sourcing
 7. Every shipped audio and haptic asset is bundled in the install; no cue depends on connectivity or offline content preparation.
 8. Each audio asset has a provenance record under the accepted content-rights register: original, free-licensed, or reviewed AI-generated, with no paid license.
 9. Cue durations stay within the accepted limits, and no cue gates or delays advancement.
-10. The physical-device qualification runs already include muted audio; add sound-on runs with VoiceOver and TalkBack active to confirm cues never mask announcements. This amends the release scenarios under [Mobile device support and accessibility](https://github.com/0xRowdy/true-count/issues/25).
+10. The physical-device qualification runs already include muted audio; add sound-on runs with VoiceOver and TalkBack active to confirm cues never mask announcements. This amends the release scenarios under [Mobile device support and accessibility](https://github.com/0xRowdy/tableside/issues/25).
 
 ## Evidence
 

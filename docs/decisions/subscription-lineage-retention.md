@@ -1,6 +1,6 @@
 # Subscription ownership and account erasure — accepted planning decision
 
-For [Subscription lineage retention and late restoration](https://github.com/0xRowdy/true-count/issues/44#issuecomment-5637393026). The user accepted minimum purchase/ownership information, requested no elaborate recovery after permanent erasure, and explicitly retained the previously accepted **30-day automatic permanent-deletion deadline**. This is a product and implementation contract, not confirmation that paid-access forfeiture is permitted by store terms or applicable law.
+For [Subscription lineage retention and late restoration](https://github.com/0xRowdy/tableside/issues/44#issuecomment-5637393026). The user accepted minimum purchase/ownership information, requested no elaborate recovery after permanent erasure, and explicitly retained the previously accepted **30-day automatic permanent-deletion deadline**. This is a product and implementation contract, not confirmation that paid-access forfeiture is permitted by store terms or applicable law.
 
 ## Account lifecycle and scope
 
@@ -52,7 +52,7 @@ The common protected-outcome and restore-fencing contract remains the accepted d
 
 - [Purchase ownership after erasure](../research/purchase-ownership-after-erasure.md): store purchase proof can return after RevenueCat deletion, but cannot reconstruct erased app ownership or forfeiture intent.
 - [Explicit erasure and subscription value](../research/subscription-erasure-forfeiture.md): the checked public rules do not directly settle deliberate-erasure forfeiture; paid-service fulfillment remains a material qualification.
-- [US launch privacy rights and release disclosures](https://github.com/0xRowdy/true-count/issues/36): final data-retention/erasure disclosures and narrowly identified exceptions, with no indefinite hidden ownership ledger.
-- [Beta and production store distribution readiness](https://github.com/0xRowdy/true-count/issues/45): paid-value/forfeiture qualification, continued-renewal handling, actual restore behavior and purchase/re-ingestion matrix before production billing.
+- [US launch privacy rights and release disclosures](https://github.com/0xRowdy/tableside/issues/36): final data-retention/erasure disclosures and narrowly identified exceptions, with no indefinite hidden ownership ledger.
+- [Beta and production store distribution readiness](https://github.com/0xRowdy/tableside/issues/45): paid-value/forfeiture qualification, continued-renewal handling, actual restore behavior and purchase/re-ingestion matrix before production billing.
 
 The product decision is resolved with those explicit release qualifications. Their completion is not claimed, and any conflict that changes this policy requires a new product choice.

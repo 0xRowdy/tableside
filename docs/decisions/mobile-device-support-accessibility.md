@@ -1,6 +1,6 @@
 # Mobile device support and accessibility — accepted decision
 
-Accepted through Q1–Q12 in the live discussion for [Mobile device support and accessibility](https://github.com/0xRowdy/true-count/issues/25), including the reviewed interaction prototype, physical-device matrix, and release evidence requirements. This is a planning decision; it does not certify an implemented app or completed native qualification.
+Accepted through Q1–Q12 in the live discussion for [Mobile device support and accessibility](https://github.com/0xRowdy/tableside/issues/25), including the reviewed interaction prototype, physical-device matrix, and release evidence requirements. This is a planning decision; it does not certify an implemented app or completed native qualification.
 
 ## Accepted scope: Q1–Q9
 
@@ -16,7 +16,7 @@ Accepted through Q1–Q12 in the live discussion for [Mobile device support and 
 
 ## Accepted table-control interaction: Q10
 
-The user accepted the [standalone throwaway prototype](https://github.com/0xRowdy/true-count/blob/02decc7e217f7f95611213e72193f8b5d004c37c/docs/prototypes/mobile-accessibility.prototype.html) in Q10. It explores three bounded scenarios:
+The user accepted the [standalone throwaway prototype](https://github.com/0xRowdy/tableside/blob/02decc7e217f7f95611213e72193f8b5d004c37c/docs/prototypes/mobile-accessibility.prototype.html) in Q10. It explores three bounded scenarios:
 
 1. Select a roulette split on the graphical presentation, set its total stake, and edit the same wager using the named selector. Presentation changes do not place an additional wager.
 2. Enter a Place 8 amount without submitting; change presentation and layout, then submit the preserved amount.

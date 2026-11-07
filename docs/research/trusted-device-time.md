@@ -1,6 +1,6 @@
 # Trusted device time and boot continuity
 
-Research date: 2026-09-06. Decision ticket: [Local persistence and account synchronization architecture](https://github.com/0xRowdy/true-count/issues/21).
+Research date: 2026-09-06. Decision ticket: [Local persistence and account synchronization architecture](https://github.com/0xRowdy/tableside/issues/21).
 
 ## Finding and status
 

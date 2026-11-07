@@ -1,6 +1,6 @@
 # Prelaunch age eligibility — accepted decision
 
-For [Prelaunch age eligibility and competitor-informed audience policy](https://github.com/0xRowdy/true-count/issues/42). Q1–Q8 and Q10–Q11 were accepted in the live discussion. The original Q9 proposal was rejected and replaced by case-triggered restrictions and manual support review. The user confirmed this consolidation in the live discussion. Planning only; the canonical resolution is recorded on the issue.
+For [Prelaunch age eligibility and competitor-informed audience policy](https://github.com/0xRowdy/tableside/issues/42). Q1–Q8 and Q10–Q11 were accepted in the live discussion. The original Q9 proposal was rejected and replaced by case-triggered restrictions and manual support review. The user confirmed this consolidation in the live discussion. Planning only; the canonical resolution is recorded on the issue.
 
 ## Audience and feature access
 
@@ -60,9 +60,9 @@ Actual knowledge of an under-13 user's personal-data collection can trigger COPP
 
 Existing tickets own the remaining focused qualifications; do not create duplicate audience decisions:
 
-- [Launch advertising provider and privacy controls](https://github.com/0xRowdy/true-count/issues/35): provider support for eligible teens, contextual-ad data collection and SDK startup, identifiers, consent, no-ad fallback, adult behavior and retention.
-- [US launch privacy rights and release disclosures](https://github.com/0xRowdy/true-count/issues/36): exact allowed derived eligibility fields and support retention, teen-data protections and limited analytics, case-triggered child-data handling and authorized export/deletion, current federal/state applicability, consent and disclosures. Resolve any required handling that existing account tools cannot support explicitly.
-- [Beta and production store distribution readiness](https://github.com/0xRowdy/true-count/issues/45): truthful rating/audience inputs, actual teen platform availability, age-signal and required approval/revocation/significant-update paths, older-device fallback and restricted-access scenarios. Verify current effective dates and litigation before relying on regional duties.
-- [Disposable beta and durable-service transition](https://github.com/0xRowdy/true-count/issues/39): apply this audience policy to external beta invitations as well as production, preserving sandbox-only purchasing and isolated beta accounts.
+- [Launch advertising provider and privacy controls](https://github.com/0xRowdy/tableside/issues/35): provider support for eligible teens, contextual-ad data collection and SDK startup, identifiers, consent, no-ad fallback, adult behavior and retention.
+- [US launch privacy rights and release disclosures](https://github.com/0xRowdy/tableside/issues/36): exact allowed derived eligibility fields and support retention, teen-data protections and limited analytics, case-triggered child-data handling and authorized export/deletion, current federal/state applicability, consent and disclosures. Resolve any required handling that existing account tools cannot support explicitly.
+- [Beta and production store distribution readiness](https://github.com/0xRowdy/tableside/issues/45): truthful rating/audience inputs, actual teen platform availability, age-signal and required approval/revocation/significant-update paths, older-device fallback and restricted-access scenarios. Verify current effective dates and litigation before relying on regional duties.
+- [Disposable beta and durable-service transition](https://github.com/0xRowdy/tableside/issues/39): apply this audience policy to external beta invitations as well as production, preserving sandbox-only purchasing and isolated beta accounts.
 
 Before external beta invitations or launch, qualify applicable age/approval requirements on the supported platforms and resolve material conflicts with this policy. This planning decision does not certify store approval, SDK behavior, legal compliance, or authorize distribution. Automated correction and proactive age investigation remain deferred unless actual cases justify revisiting them.

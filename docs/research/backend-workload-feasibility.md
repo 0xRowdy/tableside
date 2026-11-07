@@ -1,6 +1,6 @@
 # Backend workload and cost feasibility
 
-Research for [Backend workload and cost feasibility](https://github.com/0xRowdy/true-count/issues/37), part of the [True Count — MVP decision map](https://github.com/0xRowdy/true-count/issues/1). Investigated 2026-09-08. This is a bounded planning investigation, not a production backend or authorization to provision services.
+Research for [Backend workload and cost feasibility](https://github.com/0xRowdy/tableside/issues/37), part of the [True Count — MVP decision map](https://github.com/0xRowdy/tableside/issues/1). Investigated 2026-09-08. This is a bounded planning investigation, not a production backend or authorization to provision services.
 
 ## Evidence and reproduction
 
@@ -8,13 +8,13 @@ Research for [Backend workload and cost feasibility](https://github.com/0xRowdy/
 - [Provider pricing and workload arithmetic](backend-workload-provider-pricing.md) give current primary sources, complete-stack sensitivities, provider-call boundaries and separate post-MVP costs.
 - The accompanying harness and calculator are experimental assets on the research branch. They do not replace the accepted implementation contracts.
 
-The workload is fixed by [Backend operating envelope and disaster recovery](https://github.com/0xRowdy/true-count/issues/28#issuecomment-5573796177): 1,000/5,000 MAU, 20,000/100,000 sessions and 400,000/2,000,000 foreground minutes per month, with 100/500 simultaneously connected players. Two devices per player is an additional stress case. The 10% subscriber fraction, two emails per MAU, ten analytics events per session and 20% routine retries are illustrative inputs, not product restrictions or forecasts.
+The workload is fixed by [Backend operating envelope and disaster recovery](https://github.com/0xRowdy/tableside/issues/28#issuecomment-5573796177): 1,000/5,000 MAU, 20,000/100,000 sessions and 400,000/2,000,000 foreground minutes per month, with 100/500 simultaneously connected players. Two devices per player is an additional stress case. The 10% subscriber fraction, two emails per MAU, ten analytics events per session and 20% routine retries are illustrative inputs, not product restrictions or forecasts.
 
 ## What the evidence can establish
 
 Local SQL operations can exercise atomic account state, receipts and change-feed acceptance; conflicting allowance ownership; sharing withdrawal ordering; materialized summary snapshots; chunk completion; and cleanup. They can measure the cost of a representative implementation and expose failures. They cannot establish Supabase capacity, authenticated API isolation, Realtime delivery, mobile synchronization, nationwide latency, webhook delivery or store verification.
 
-The managed implementation must preserve the [accepted synchronization contract](https://github.com/0xRowdy/true-count/issues/21#issuecomment-5565344184). In particular, snapshot creation must pair summaries, totals and a watermark under the account synchronization-head lock. Network pages may then read that immutable snapshot; independent live pages cannot be treated as a consistent snapshot. Private results, account changes, receipts and feed updates must commit together. Subscription and email calls remain external to these transactions.
+The managed implementation must preserve the [accepted synchronization contract](https://github.com/0xRowdy/tableside/issues/21#issuecomment-5565344184). In particular, snapshot creation must pair summaries, totals and a watermark under the account synchronization-head lock. Network pages may then read that immutable snapshot; independent live pages cannot be treated as a consistent snapshot. Private results, account changes, receipts and feed updates must commit together. Subscription and email calls remain external to these transactions.
 
 ## Interpretation rules
 
@@ -29,6 +29,6 @@ The managed implementation must preserve the [accepted synchronization contract]
 
 The $50 initial backend target and $40 projected-spend alert remain the accepted policy. Any proposed increase, payload/scheduling policy or service-tier change requires a subsequent decision. The three-game launch scope, saved histories, atomicity and privacy barriers are preserved.
 
-Independent B2 backups, restore exercises and automated AI operations remain after MVP functionality. Their incremental executor, transfer, storage, model and notification costs belong in a separate subtotal; they are neither free nor a new MVP gate. The existing [Disposable beta and durable-service transition](https://github.com/0xRowdy/true-count/issues/39) owns when durable service and its recovery promises begin.
+Independent B2 backups, restore exercises and automated AI operations remain after MVP functionality. Their incremental executor, transfer, storage, model and notification costs belong in a separate subtotal; they are neither free nor a new MVP gate. The existing [Disposable beta and durable-service transition](https://github.com/0xRowdy/tableside/issues/39) owns when durable service and its recovery promises begin.
 
-Finite billing/control retention remains [Billing and recovery-control retention evidence](https://github.com/0xRowdy/true-count/issues/38), with policy acceptance in [US launch privacy rights and release disclosures](https://github.com/0xRowdy/true-count/issues/36). A benchmark deletion or receipt-size measurement does not establish a safe age-only purge policy.
+Finite billing/control retention remains [Billing and recovery-control retention evidence](https://github.com/0xRowdy/tableside/issues/38), with policy acceptance in [US launch privacy rights and release disclosures](https://github.com/0xRowdy/tableside/issues/36). A benchmark deletion or receipt-size measurement does not establish a safe age-only purge policy.

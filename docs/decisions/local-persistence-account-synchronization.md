@@ -1,6 +1,6 @@
 # Local persistence and account synchronization — accepted decision
 
-Accepted through the live Q1–Q15 discussion, including the integrated design and explicit follow-ups. The resolution on [Local persistence and account synchronization architecture](https://github.com/0xRowdy/true-count/issues/21#issuecomment-5565344184), part of the [MVP decision map](https://github.com/0xRowdy/true-count/issues/1), is canonical; this file preserves the reviewed decision for repository readers. This is a planning resolution, not implemented software or proof that native acceptance checks have passed.
+Accepted through the live Q1–Q15 discussion, including the integrated design and explicit follow-ups. The resolution on [Local persistence and account synchronization architecture](https://github.com/0xRowdy/tableside/issues/21#issuecomment-5565344184), part of the [MVP decision map](https://github.com/0xRowdy/tableside/issues/1), is canonical; this file preserves the reviewed decision for repository readers. This is a planning resolution, not implemented software or proof that native acceptance checks have passed.
 
 ## Realtime connection policy amendment
 
@@ -24,9 +24,9 @@ Accepted in [Growth backend budget and cost-policy limits](growth-backend-budget
 
 ## Follow-up decisions
 
-- **Q3 — Disaster recovery:** the user deferred this requirement while confirming it will be needed. The suggested maximum one hour of lost server-acknowledged updates and restoration within 24 hours remain provisional targets, not an accepted guarantee. [Backend operating envelope and disaster recovery](https://github.com/0xRowdy/true-count/issues/28) owns backup selection, recovery operations, retention, and restore validation. Restoring older data must also address withdrawn sharing, deleted records, command receipts, and allowance grants; restoring the database is not by itself proof of correct service recovery.
+- **Q3 — Disaster recovery:** the user deferred this requirement while confirming it will be needed. The suggested maximum one hour of lost server-acknowledged updates and restoration within 24 hours remain provisional targets, not an accepted guarantee. [Backend operating envelope and disaster recovery](https://github.com/0xRowdy/tableside/issues/28) owns backup selection, recovery operations, retention, and restore validation. Restoring older data must also address withdrawn sharing, deleted records, command receipts, and allowance grants; restoring the database is not by itself proof of correct service recovery.
 - Monthly active players, sessions per player, persisted result sizes, and synchronization traffic have not been established. The same operations follow-up owns these workload and cost assumptions. Any pricing examples must identify their assumptions rather than present them as forecasts.
-- [Launch markets and data residency](https://github.com/0xRowdy/true-count/issues/27) owns target markets, production region selection and associated provider/residency requirements.
+- [Launch markets and data residency](https://github.com/0xRowdy/tableside/issues/27) owns target markets, production region selection and associated provider/residency requirements.
 
 ## Existing contracts
 
@@ -156,7 +156,7 @@ Version API operations and payload encodings, keep migrations in source control,
 
 Use one production Supabase project and local development initially. Choose its exact region together with launch markets/data-residency requirements in release-readiness planning. Do not buy PITR or claim the provisional disaster targets are met. Carry recovery into a focused decision covering backups/independent copies, protected control state, restore testing, stale-device replay and costs. Authentication/account lifecycle owns sign-in methods, revocation, export/deletion and stale-account rejection. Subscription verification owns store integration, purchase linkage and normalized entitlement updates. Both consume stable account IDs and these authorized mutation/receipt boundaries; neither may reassign private data, purchases or allowance by editing a client owner field.
 
-[Backend operating envelope and disaster recovery](https://github.com/0xRowdy/true-count/issues/28) will settle launch workload assumptions, measured storage/API costs, backup retention, recovery objectives and recovery testing within or explicitly revising the budget. [Launch markets and data residency](https://github.com/0xRowdy/true-count/issues/27) will settle target markets and the resulting Supabase/probe region requirements. Both remain part of the MVP map; deferral from this ticket does not mean implementation or release may ignore them.
+[Backend operating envelope and disaster recovery](https://github.com/0xRowdy/tableside/issues/28) will settle launch workload assumptions, measured storage/API costs, backup retention, recovery objectives and recovery testing within or explicitly revising the budget. [Launch markets and data residency](https://github.com/0xRowdy/tableside/issues/27) will settle target markets and the resulting Supabase/probe region requirements. Both remain part of the MVP map; deferral from this ticket does not mean implementation or release may ignore them.
 
 ### Required scenario acceptance
 
