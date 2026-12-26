@@ -1,44 +1,48 @@
 # Design frames
 
-`design/Tableside.pen` holds every screen. UI follows the final frames, so read the frame before building or reviewing a screen.
+`design/Tableside.fig` holds every screen. It is an OpenPencil document. UI follows the final frames, so read the frame before building or reviewing a screen.
+
+## Frame ids
+
+Code, decisions, specs and issues cite frames by their Pencil id (`jvB3q`). The `.fig` has its own ids (`1:33069`). `design/frame-ids.tsv` maps one to the other:
+
+```sh
+awk '$1 == "jvB3q" { print $2 }' design/frame-ids.tsv   # Pencil id -> .fig id
+awk '$2 == "1:33069" { print $1 }' design/frame-ids.tsv # and back
+```
+
+Keep the existing citations. A frame made after the move has only a `.fig` id: cite that, and leave the table alone.
 
 ## Reading the file
 
-- The file is encrypted: read it through the pencil MCP tools only. Load them with ToolSearch (`mcp__pencil__*`), then read the server's skill with `read_skill` before the first `execute`.
-- `execute` needs the file open in the Pen app and `filePath` set to the absolute path of `design/Tableside.pen`.
-- Read with `Get`, `Print`, `GetVariables` and `TakeScreenshot`. Edit only for a ticket that asks for frame changes (see Editing).
-- The file keeps hidden leftovers. Skip every subtree with `enabled === false` or `visible === false`.
-- Functions don't persist between `execute` calls: define helpers in the same call that uses them.
-- If the MCP is unavailable (for example, the pen.dev plan's usage limit), read through the Pen CLI in headless mode instead. It needs no running app. Pipe `execute` calls in and point `--out` at a scratch path so the repo file is never written. It may print a 401 error stack when the CLI login has expired; local reads still run.
+- Use the `openpencil` CLI on the file (`openpencil --help`, and the `open-pencil` skill). It needs no running app. The `open-pencil` MCP server works on the document open in the desktop app.
+- The file is large, so each command takes several seconds. Read one frame at a time.
+- The file keeps hidden leftovers. Skip every subtree with `visible === false`.
 
-  ```sh
-  printf '%s\n' "execute({ input: '<snippet>' })" 'exit()' \
-    | pen interactive --in design/Tableside.pen --out "$TMPDIR/pen-read.pen"
-  ```
-
-  The snippet sits inside single quotes, so use double quotes for strings within it. Use the CLI for reading only; frame edits still go through the live session (see Editing).
+```sh
+F=design/Tableside.fig
+openpencil node $F --id 1:33069                               # one node's properties
+openpencil export $F --node 1:33069 -s 2 -o "$TMPDIR/f.png"   # a picture
+openpencil export $F --node 1:33069 -f jsx -o "$TMPDIR/f.jsx" # structure and text
+openpencil variables $F                                       # design tokens
+openpencil find $F --name 'S1-04'                             # frames by name
+```
 
 Dump one frame's visible text and layout:
 
-```js
-const dump = (id, maxDepth = 6) => Get(id, (n, c) => {
-  if (n.enabled === false || n.visible === false || c.depth > maxDepth) { c.skipChildren(); return; }
-  const b = c.bounds, pad = '  '.repeat(c.depth);
-  if (n.type === 'text') Print(pad + 'T', n.id, JSON.stringify(n.content), n.fontSize, n.fontWeight, n.fill);
-  else Print(pad + (n.type === 'ref' ? 'R:' + n.ref : n.type[0].toUpperCase()), n.id, n.name,
-    Math.round(b.x), Math.round(b.y), Math.round(b.width) + 'x' + Math.round(b.height),
-    n.layout || '', n.gap ?? '', JSON.stringify(n.padding ?? ''), n.fill || '');
-}, { resolveInstances: true }); // add resolveVariables: true for hex values
-dump('<frame id>', 4);
+```sh
+openpencil eval design/Tableside.fig --stdin <<'JS'
+const out = [];
+const walk = (n, depth) => {
+  if (!n.visible || depth > 6) return;
+  out.push('  '.repeat(depth) + [n.type, n.id, n.name, `${Math.round(n.x)},${Math.round(n.y)}`,
+    `${Math.round(n.width)}x${Math.round(n.height)}`, n.type === 'TEXT' ? JSON.stringify(n.characters) : ''].join(' '));
+  for (const c of n.children ?? []) walk(c, depth + 1);
+};
+walk(await figma.getNodeByIdAsync('1:33069'), 0);
+console.log(out.join('\n'));
+JS
 ```
-
-List a spec's top-level frames (a visitor-less `Get` is refused):
-
-```js
-Get((n, c) => { if (c.depth === 0) { c.skipChildren(); if (/S1-/.test(n.name || '')) Print(n.id, n.name, n.x, n.y); } });
-```
-
-`TakeScreenshot(['<frame id>'])` is costly; use it to settle a layout question the dump leaves open.
 
 ## Finding a spec's frames
 
@@ -52,7 +56,7 @@ Get((n, c) => { if (c.depth === 0) { c.skipChildren(); if (/S1-/.test(n.name || 
   | 6 | 60500–74900 |
   | 7 | 76500–89300 |
 
-  Use the listing recipe for a spec not in the table.
+  Use `openpencil find` for a spec not in the table.
 - Build frames prefixed `[MVP]`; skip `[Later…]`, `superseded` and `retired` frames. A superseding frame names the frame it replaces.
 - `Annotation — … (not UI)` frames under a screen are designer notes, in the pink `--annotation` color: read them, never draw them.
 - The NOTES frame (`egBbr`, x 3700, y 5800) records design rulings per spec in columns, by question id (`Q3`, `S6-Q4`, …). Read the column for your spec.
@@ -60,14 +64,18 @@ Get((n, c) => { if (c.depth === 0) { c.skipChildren(); if (/S1-/.test(n.name || 
 
 ## Editing
 
-A ticket that asks for frame changes runs in a live session: the owner opens the file in Pen, the agent edits.
+Edit only for a ticket that asks for frame changes.
 
-- Check out the design branch first: Pen loads and saves whichever branch is checked out. Commit `design/Tableside.pen` alone on that branch.
-- Edit with `Insert`, `Copy`, `Update` and `Move`. Check each new frame with `TakeScreenshot`.
+- `.fig` is binary: git can't merge two edits. Work on one design branch at a time, and commit `design/Tableside.fig` alone on it.
+- Edit in the OpenPencil app (by hand or through the MCP server), or headless with `openpencil eval design/Tableside.fig --stdin -w`. Don't do both at once: whichever saves last wins.
+- Check each new or changed frame with `openpencil export`.
 - Place new frames inside the spec's canvas band, clear of other frames. The NOTES board `egBbr` covers x 3700–6532, y 5800–9971.
-- Scope each `Get` to a frame id, or skip children at depth 0. A whole-document walk gets interrupted.
-- Save with the pencil `save` tool; if it fails, ask the owner to press Cmd+S. Confirm `git status` shows the file changed.
-- A newer Pen raises the file's `"version"` when it saves (2.21 → 2.22). Commit that line with design work and leave it out of other commits.
+- To give an instance's text a literal size where the component uses a `--text-*` variable, call `openpencil.unbindVariable(node, 'fontSize')` first. `setBoundVariable('fontSize', null)` is lost on save.
+- Card suits (♠ ♣ ♥ ♦) use Noto Sans Symbols 2: Inter has no glyph for most of them.
+
+### The move from Pencil
+
+`Tableside.pen` was converted on 2026-12-26 with OpenPencil 0.19.0; its last version is in git at `f2dc4e8`. The converter dropped icon colour variables and some instance overrides (font size, stroke width, direction), and they were put back from the `.pen`. Fifteen instances whose direction differs from their component are now plain frames. Known differences: suits draw slightly smaller, and `[Later] 11 Multiplayer Table — Craps` is taller because its chat panel no longer clips.
 
 ## Copy
 
@@ -75,7 +83,7 @@ Frame copy is final, with one standing correction: the player-facing "Deviation 
 
 ## Design tokens
 
-The file's variables (`GetVariables()`, one `dark` theme) are the source of truth; the Design System frame `bi8Au` (x 0, y −1249) draws them. `apps/mobile/src/theme/tokens.ts` mirrors the subset the app uses:
+The file's variables (`openpencil variables`; collections `mode`, with one mode, `dark`, and `text`, with `standard`, `large` and `larger`) are the source of truth; the Design System frame `bi8Au` (x 0, y −1249) draws them. `apps/mobile/src/theme/tokens.ts` mirrors the subset the app uses:
 
 - `palette` keys are the camelCase of the variable name (`--muted-foreground` → `mutedForeground`). Add a variable when a screen needs it, with an `essentialPairs` entry for any text or graphic use.
 - `--space-1..16` → `space`, `--radius-*` → `radius`, `--font-display` (Fraunces) / `--font-ui` (Inter) → `fonts`. Load each font weight a screen uses.

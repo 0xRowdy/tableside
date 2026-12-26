@@ -273,7 +273,7 @@ describe('blackjack free play', () => {
     }
   });
 
-  // docs/decisions/press-feedback.md rules 2 and 4; design/Tableside.pen RsrEO
+  // docs/decisions/press-feedback.md rules 2 and 4; design/Tableside.fig RsrEO
   it('shades an open bet spot while held, and an in-play spot neither responds nor dims', async () => {
     const touch = {
       nativeEvent: { touches: [], changedTouches: [], identifier: 1, locationX: 0, locationY: 0, pageX: 0, pageY: 0, timestamp: 0 },

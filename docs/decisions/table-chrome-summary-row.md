@@ -4,7 +4,7 @@ Accepted 2026-11-18. The owner approved the frames and asked for the same chrome
 
 ## Frames
 
-In `design/Tableside.pen`. The replaced frames are renamed `[Superseded] … replaced by <id>`.
+In `design/Tableside.fig`. The replaced frames are renamed `[Superseded] … replaced by <id>`.
 
 | Screen | Frames |
 | --- | --- |

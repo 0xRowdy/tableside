@@ -198,7 +198,7 @@ export const fonts = {
 
 export const textScale = { display: 1.5, body: 2 } as const;
 
-// docs/decisions/text-size-type-floor.md; design/Tableside.pen --text-* (bi8Au)
+// docs/decisions/text-size-type-floor.md; design/Tableside.fig --text-* (bi8Au)
 export const TEXT_STEPS = ['standard', 'large', 'larger'] as const;
 export type TextStep = (typeof TEXT_STEPS)[number];
 

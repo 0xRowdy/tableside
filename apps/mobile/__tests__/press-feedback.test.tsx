@@ -1,4 +1,4 @@
-// docs/decisions/press-feedback.md; design/Tableside.pen TlHUq, y0vT7, RsrEO, u6KqZy
+// docs/decisions/press-feedback.md; design/Tableside.fig TlHUq, y0vT7, RsrEO, u6KqZy
 
 import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react-native';
 import { StyleSheet } from 'react-native';

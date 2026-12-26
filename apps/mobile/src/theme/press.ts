@@ -1,4 +1,4 @@
-// docs/decisions/press-feedback.md; design/Tableside.pen TlHUq, RsrEO
+// docs/decisions/press-feedback.md; design/Tableside.fig TlHUq, RsrEO
 import { palette } from './tokens';
 
 export const pressStyle = {

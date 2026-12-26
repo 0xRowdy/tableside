@@ -268,7 +268,7 @@ These belong to the table, never to the chrome.
 The web account page cannot load web fonts (its CSP sets `font-src 'none'`), so it uses the system UI stack with the same palette.
 
 ### Hierarchy
-Sizes are roles, not numbers. Each role has a size per **text step** (Standard, Large and Larger), set by the player in More › Settings › Text size and in first run. Standard is the default and is tuned for older eyes at the phone's default text size. In code the ramp is `typeRamp` in `apps/mobile/src/theme/tokens.ts`; in `design/Tableside.pen` it is the `--text-*` variables on the `text` theme axis. See `docs/decisions/text-size-type-floor.md`.
+Sizes are roles, not numbers. Each role has a size per **text step** (Standard, Large and Larger), set by the player in More › Settings › Text size and in first run. Standard is the default and is tuned for older eyes at the phone's default text size. In code the ramp is `typeRamp` in `apps/mobile/src/theme/tokens.ts`; in `design/Tableside.fig` it is the `--text-*` variables on the `text` theme axis. See `docs/decisions/text-size-type-floor.md`.
 
 | Role | Standard / Large / Larger | Face | Used for |
 | --- | --- | --- | --- |
