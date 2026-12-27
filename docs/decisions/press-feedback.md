@@ -4,7 +4,7 @@ Accepted 2026-11-24. Two narrow refinements inside DESIGN.md's mood rule: calm, 
 
 ## Frames
 
-In `design/Tableside.pen`. The NOTES board `egBbr` has the section "Delight · 24 Nov", in the spec 6 column.
+In `design/Tableside.fig`. The NOTES board `egBbr` has the section "Delight · 24 Nov", in the spec 6 column.
 
 | What | Standard | Larger | Replaces |
 | --- | --- | --- | --- |

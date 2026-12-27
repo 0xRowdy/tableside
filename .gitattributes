@@ -1,0 +1,2 @@
+# OpenPencil documents are binary: git can neither diff nor merge them.
+*.fig binary

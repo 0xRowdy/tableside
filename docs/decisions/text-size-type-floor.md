@@ -6,7 +6,7 @@ This note adds to `mobile-device-support-accessibility.md`, which already requir
 
 ## Type ramp
 
-Every text size is a role. In `design/Tableside.pen` each role is a `--text-*` variable with one value per text step (theme axis `text`). In the app it is a role in `apps/mobile/src/theme/tokens.ts`. Nothing sets a raw point size.
+Every text size is a role. In `design/Tableside.fig` each role is a `--text-*` variable with one value per text step (theme axis `text`). In the app it is a role in `apps/mobile/src/theme/tokens.ts`. Nothing sets a raw point size.
 
 | Role | Standard | Large | Larger | Face | Used for |
 | --- | --- | --- | --- | --- | --- |

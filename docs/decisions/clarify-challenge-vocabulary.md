@@ -4,7 +4,7 @@ Accepted 2026-11-23. The 2026-11-18 design critique (`.impeccable/critique/2026-
 
 ## Frames
 
-In `design/Tableside.pen`. The replaced frames are renamed `[Superseded] … replaced by <id>`. The NOTES board `egBbr` has the section "Clarify · 22 Nov".
+In `design/Tableside.fig`. The replaced frames are renamed `[Superseded] … replaced by <id>`. The NOTES board `egBbr` has the section "Clarify · 22 Nov".
 
 | Screen | Frames | Replaces |
 | --- | --- | --- |

@@ -367,7 +367,7 @@ function Chip({ option, selected, onPress }: { option: (typeof CHIPS)[number]; s
   );
 }
 
-// docs/decisions/press-feedback.md; design/Tableside.pen RsrEO
+// docs/decisions/press-feedback.md; design/Tableside.fig RsrEO
 export function PressShade({ pressed, corner }: { pressed: boolean; corner: number }) {
   return pressed ? <View testID="press-shade" style={[StyleSheet.absoluteFill, { pointerEvents: 'none', borderRadius: corner, backgroundColor: palette.pressShade }]} /> : null;
 }

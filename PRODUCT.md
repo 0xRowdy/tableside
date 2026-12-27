@@ -59,7 +59,7 @@ Success: a player's adherence to their chosen strategy improves, and they can se
 
 ## Evidence on Hand
 
-- Design frames: `design/Tableside.pen` and `design/Tableside-assets/`. Read frames through the CLI (see `docs/agents/design-frames.md`); Pencil editing access ended 2026-11-17.
+- Design frames: `design/Tableside.fig` and `design/Tableside-assets/`. An OpenPencil document, moved from Pencil on 2026-12-26; see `docs/agents/design-frames.md` for reading and editing.
 - Research: `docs/research/` holds strategy, lessons, pricing, privacy and age-eligibility research. Game-rule and strategy sources include Blackjack Apprenticeship, Casino Quest, Wizard of Odds and QFIT, all for reference and research attribution only.
 - **Absent:** no users, testimonials, reviews, ratings, download counts, press or endorsements exist. Do not invent any of them. Example data in frames (scenario personas like Dana, fixed counts and balances) is illustrative only.
 

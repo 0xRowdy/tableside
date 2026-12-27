@@ -358,7 +358,7 @@ export function createDevice(stack: LocalStack, options: DeviceOptions): Simulat
   const startPractice = async ({
     activityId,
     longerThan,
-    clock: practiceClock = new PracticeClock(undefined, true),
+    clock: practiceClock = new PracticeClock(clock.now(), true),
   }: { readonly activityId?: string; readonly longerThan?: number; readonly clock?: PracticeClock } = {}) => {
     const opening = openSession(app);
     const { account } = app;
